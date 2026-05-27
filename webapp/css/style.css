@@ -1,0 +1,164 @@
+/* PAGE BACKGROUND */
+
+.sapMPage {
+    background: linear-gradient(to right, #f4f7fb, #eef3ff);
+}
+
+
+/* SIDEBAR */
+
+.sapTntToolPageAside {
+    background: #111827 !important;
+}
+
+
+/* NAVIGATION ITEMS */
+
+.sapTntNavLIItem {
+    border-radius: 12px;
+    margin: 6px;
+    transition: all 0.3s ease;
+}
+
+.sapTntNavLIItem:hover {
+    background-color: rgba(255,255,255,0.08);
+}
+
+.sapTntNavLIItemSelected {
+    background: linear-gradient(135deg, #2563eb, #3b82f6) !important;
+}
+
+.sapTntNavLIItem span {
+    color: white !important;
+}
+
+
+/* DASHBOARD TILES */
+
+.tileLayout {
+
+    width: 240px !important;
+    min-height: 210px !important;
+
+    margin: 1rem;
+
+    border-radius: 24px;
+
+    padding: 1rem;
+
+    background: rgba(255,255,255,0.75);
+
+    backdrop-filter: blur(14px);
+
+    box-shadow:
+        0 8px 32px rgba(31,38,135,0.15);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+    overflow: visible !important;
+}
+
+.tileLayout:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,0.18);
+}
+
+
+/* TILE CONTENT */
+
+.sapMGT {
+    overflow: visible !important;
+}
+
+.sapMGTContent {
+    padding: 1rem !important;
+}
+
+
+/* TEXT FIXES */
+
+.sapMText,
+.sapMTitle {
+
+    white-space: normal !important;
+
+    overflow: visible !important;
+
+    text-overflow: unset !important;
+
+    word-break: break-word;
+}
+
+
+/* TYPOGRAPHY */
+
+.sapMTitle {
+    color: #111827;
+    font-weight: 700;
+}
+
+.sapMText {
+    color: #4b5563;
+}
+
+
+/* TABLES */
+
+.sapMListTbl {
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    background: white;
+
+    box-shadow:
+        0 4px 20px rgba(0,0,0,0.06);
+}
+
+
+/* HEADER */
+
+.sapMIBar {
+    background: white !important;
+}
+
+.sapMPageHeader {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+/* CARD CONTAINERS */
+
+.dashboardCard {
+
+    padding: 1rem;
+
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.7);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow:
+        0 4px 18px rgba(0,0,0,0.08);
+}
+
+
+/* RESPONSIVE FIX */
+
+@media (max-width: 768px) {
+
+    .tileLayout {
+
+        width: 100% !important;
+      
+
+        min-height: auto !important;
+    }
+}

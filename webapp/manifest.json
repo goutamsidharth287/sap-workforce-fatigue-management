@@ -1,0 +1,236 @@
+{
+  "_version": "1.84.0",
+
+  "sap.app": {
+
+    "id": "project2",
+
+    "type": "application",
+
+    "i18n": "i18n/i18n.properties",
+
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+
+    "title": "{{appTitle}}",
+
+    "description": "{{appDescription}}",
+
+    "resources": "resources.json",
+
+    "dataSources": {
+
+      "mainService": {
+
+        "uri": "http://localhost:4004/odata/v4/workforce/",
+
+        "type": "OData",
+
+        "settings": {
+          "odataVersion": "4.0"
+        }
+      }
+    },
+
+    "sourceTemplate": {
+
+      "id": "@sap/generator-fiori:basic",
+
+      "version": "1.24.0",
+
+      "toolsId": "5f2dfc6c-524a-469d-9383-49bbc73551c3"
+    }
+  },
+
+  "sap.ui": {
+
+    "technology": "UI5",
+
+    "icons": {
+
+      "icon": "",
+
+      "favIcon": "",
+
+      "phone": "",
+
+      "phone@2": "",
+
+      "tablet": "",
+
+      "tablet@2": ""
+    },
+
+    "deviceTypes": {
+
+      "desktop": true,
+
+      "tablet": true,
+
+      "phone": true
+    }
+  },
+
+  "sap.ui5": {
+
+    "flexEnabled": true,
+
+    "dependencies": {
+
+      "minUI5Version": "1.148.0",
+
+      "libs": {
+
+        "sap.m": {},
+
+        "sap.ui.core": {},
+
+        "sap.tnt": {},
+
+        "sap.f": {},
+
+        "sap.viz": {}
+      }
+    },
+
+    "contentDensities": {
+
+      "compact": true,
+
+      "cozy": true
+    },
+
+    "models": {
+
+      "i18n": {
+
+        "type": "sap.ui.model.resource.ResourceModel",
+
+        "settings": {
+
+          "bundleName": "project2.i18n.i18n"
+        }
+      },
+
+      "": {
+
+        "type": "sap.ui.model.odata.v4.ODataModel",
+
+        "settings": {
+
+          "synchronizationMode": "None"
+        },
+
+        "dataSource": "mainService"
+      }
+    },
+
+    "resources": {
+
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+
+    "routing": {
+
+      "config": {
+
+        "routerClass": "sap.m.routing.Router",
+
+        "viewType": "XML",
+
+        "viewPath": "project2.view",
+
+        "controlId": "app",
+
+        "controlAggregation": "pages",
+
+        "async": true,
+
+        "transition": "slide"
+      },
+
+      "routes": [
+
+        {
+          "pattern": "",
+          "name": "dashboard",
+          "target": "dashboard"
+        },
+        {
+  "pattern": "fatigueAnalyzer",
+  "name": "fatigueAnalyzer",
+  "target": "fatigueAnalyzer"
+},
+
+        {
+          "pattern": "myShifts",
+          "name": "myShifts",
+          "target": "myShifts"
+        },
+
+        {
+          "pattern": "fatigueAlerts",
+          "name": "fatigueAlerts",
+          "target": "fatigueAlerts"
+        },
+
+        {
+          "pattern": "analytics",
+          "name": "analytics",
+          "target": "analytics"
+        },
+        {
+  "pattern": "managerDashboard",
+  "name": "managerDashboard",
+  "target": "managerDashboard"
+}
+      ],
+
+      "targets": {
+
+        "dashboard": {
+          "viewName": "Dashboard",
+          "viewId": "dashboard"
+        },
+        "fatigueAnalyzer": {
+  "viewName": "FatigueAnalyzer",
+  "viewId": "fatigueAnalyzer"
+},
+"managerDashboard": {
+  "viewName": "ManagerDashboard"
+},
+
+        "myShifts": {
+          "viewName": "MyShifts",
+          "viewId": "myShifts"
+        },
+
+        "fatigueAlerts": {
+          "viewName": "FatigueAlerts",
+          "viewId": "fatigueAlerts"
+        },
+
+        "analytics": {
+          "viewName": "Analytics",
+          "viewId": "analytics"
+        }
+      }
+    },
+
+    "rootView": {
+
+      "viewName": "project2.view.App",
+
+      "type": "XML",
+
+      "async": true,
+
+      "id": "app"
+    }
+  }
+}

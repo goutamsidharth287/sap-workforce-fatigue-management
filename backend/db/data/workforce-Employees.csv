@@ -1,0 +1,4 @@
+ID,employeeName,department,role,fatigueLevel,status
+e1000000-0000-0000-0000-000000000001,Rahul Sharma,Operations,Supervisor,3,Active
+e1000000-0000-0000-0000-000000000002,Priya Mehta,Logistics,Operator,5,Active
+e1000000-0000-0000-0000-000000000003,Arjun Patel,Maintenance,Technician,7,At Risk

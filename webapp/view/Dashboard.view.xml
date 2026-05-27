@@ -1,0 +1,183 @@
+<mvc:View
+    controllerName="project2.controller.Dashboard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:core="sap.ui.core">
+
+    <Page id="_IDGenPage"
+        title="Workforce Pulse Dashboard"
+        class="sapUiResponsiveContentPadding">
+
+        <content>
+
+            <VBox id="_IDGenVBox" class="sapUiLargeMargin">
+
+                <!-- HEADER -->
+
+                <Title id="_IDGenTitle"
+                    text="Smart Workforce Intelligence"
+                    level="H1" />
+
+                <Text id="_IDGenText"
+                    text="AI-driven employee fatigue monitoring and workforce optimization."
+                    class="sapUiSmallMarginBottom" />
+
+                <!-- KPI TILES -->
+
+                <HBox id="_IDGenHBox"
+                    wrap="Wrap"
+                    justifyContent="SpaceAround"
+                    alignItems="Start"
+                    class="sapUiLargeMarginTop">
+
+                    <!-- TILE 1 -->
+
+                    <GenericTile id="_IDGenGenericTile"
+                        class="dashboardTile sapUiTinyMargin"
+                        press=".onTilePress"
+                        header="Workforce Efficiency">
+
+                        <customData>
+                            <core:CustomData
+                                key="route"
+                                value="analytics" />
+                        </customData>
+
+                        <TileContent id="_IDGenTileContent">
+
+                            <VBox id="_IDGenVBox6"
+                                alignItems="Center"
+                                justifyContent="Center"
+                                class="sapUiSmallMargin">
+
+                                <ProgressIndicator id="_IDGenProgressIndicator"
+                                    percentValue="86"
+                                    displayValue="86%"
+                                    state="Success"
+                                    width="90%" />
+
+                                <Text id="_IDGenText6"
+                                    text="Productivity improved this week"
+                                    wrapping="true"
+                                    textAlign="Center"
+                                    class="sapUiTinyMarginTop" />
+
+                            </VBox>
+
+                        </TileContent>
+
+                    </GenericTile>
+
+                    <!-- TILE 2 -->
+
+                    <GenericTile id="_IDGenGenericTile1"
+                        class="dashboardTile sapUiTinyMargin"
+                        press=".onTilePress"
+                        header="Fatigue Alerts">
+
+                        <customData>
+                            <core:CustomData
+                                key="route"
+                                value="fatigueAlerts" />
+                        </customData>
+
+                        <TileContent id="_IDGenTileContent1">
+
+                            <VBox id="_IDGenVBox7"
+                                alignItems="Center"
+                                justifyContent="Center"
+                                class="sapUiSmallMargin">
+
+                                <ProgressIndicator id="_IDGenProgressIndicator3"
+                                    percentValue="72"
+                                    displayValue="72%"
+                                    state="Error"
+                                    width="90%" />
+
+                                <Text id="_IDGenText7"
+                                    text="12 employees nearing fatigue limit"
+                                    wrapping="true"
+                                    textAlign="Center"
+                                    class="sapUiTinyMarginTop" />
+
+                            </VBox>
+
+                        </TileContent>
+
+                    </GenericTile>
+
+                    <!-- TILE 3 -->
+
+                    <GenericTile id="_IDGenGenericTile2"
+                        class="dashboardTile sapUiTinyMargin"
+                        press=".onTilePress"
+                        header="Employees Active">
+
+                        <customData>
+                            <core:CustomData
+                                key="route"
+                                value="myShifts" />
+                        </customData>
+
+                        <TileContent id="_IDGenTileContent2">
+
+                            <VBox id="_IDGenVBox8"
+                                alignItems="Center"
+                                justifyContent="Center"
+                                class="sapUiSmallMargin">
+
+                                <NumericContent id="_IDGenNumericContent1"
+                                    value="142"
+                                    valueColor="Good" />
+
+                                <Text id="_IDGenText8"
+                                    text="Employees currently scheduled"
+                                    wrapping="true"
+                                    textAlign="Center"
+                                    class="sapUiTinyMarginTop" />
+
+                            </VBox>
+
+                        </TileContent>
+
+                    </GenericTile>
+
+                </HBox>
+
+                <!-- AI INSIGHTS PANEL -->
+
+                <Panel id="_IDGenPanel1"
+                    headerText="AI Workforce Insights"
+                    class="sapUiLargeMarginTop dashboardCard">
+
+                    <VBox id="_IDGenVBox9" class="sapUiMediumMargin">
+
+                        <MessageStrip id="_IDGenMessageStrip3"
+                            text="AI predicts high fatigue risk for Night Shift employees."
+                            type="Warning"
+                            showIcon="true" />
+
+                        <MessageStrip id="_IDGenMessageStrip4"
+                            text="Recommendation: Rotate employees after 5 consecutive shifts."
+                            type="Information"
+                            showIcon="true"
+                            class="sapUiSmallMarginTop" />
+
+                        <MessageStrip id="_IDGenMessageStrip6"
+                            text="Productivity increased by 12% this week."
+                            type="Success"
+                            showIcon="true"
+                            class="sapUiSmallMarginTop" />
+
+                    </VBox>
+
+                </Panel>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

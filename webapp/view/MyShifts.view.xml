@@ -1,0 +1,104 @@
+<mvc:View
+    controllerName="project2.controller.MyShifts"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:cards="sap.f.cards">
+
+    <Page id="_IDGenPage1"
+        title="My Shifts"
+        class="sapUiContentPadding">
+
+        <content>
+
+            <VBox id="_IDGenVBox1" class="sapUiMediumMargin">
+
+                <Title id="_IDGenTitle1"
+                    text="Upcoming Shift Schedule"
+                    level="H2" />
+
+                <HBox id="_IDGenHBox2"
+                    wrap="Wrap"
+                    justifyContent="Start">
+
+                    <!-- SHIFT CARD 1 -->
+
+                    <f:Card id="_IDGenCard" class="sapUiMediumMarginEnd sapUiSmallMarginBottom">
+
+                        <f:header>
+                            <cards:Header id="_IDGenHeader1"
+                                title="Morning Shift"
+                                subtitle="27 May 2026" />
+                        </f:header>
+
+                        <f:content>
+
+                            <VBox id="_IDGenVBox4" class="sapUiSmallMargin">
+
+                                <ObjectStatus id="_IDGenObjectStatus"
+                                    text="Assigned"
+                                    state="Success" />
+
+                                <Text id="_IDGenText1"
+                                    text="Time: 8:00 AM - 4:00 PM" />
+
+                                <Text id="_IDGenText2"
+                                    text="Department: Operations" />
+
+                                <ProgressIndicator id="_IDGenProgressIndicator1"
+                                    percentValue="20"
+                                    displayValue="Low Fatigue Risk"
+                                    state="Success"
+                                    class="sapUiSmallMarginTop" />
+
+                            </VBox>
+
+                        </f:content>
+
+                    </f:Card>
+
+                    <!-- SHIFT CARD 2 -->
+
+                    <f:Card id="_IDGenCard1" class="sapUiSmallMarginBottom">
+
+                        <f:header>
+                            <cards:Header id="_IDGenHeader2"
+                                title="Night Shift"
+                                subtitle="28 May 2026" />
+                        </f:header>
+
+                        <f:content>
+
+                            <VBox id="_IDGenVBox5" class="sapUiSmallMargin">
+
+                                <ObjectStatus id="_IDGenObjectStatus1"
+                                    text="Overtime Assigned"
+                                    state="Warning" />
+
+                                <Text id="_IDGenText3"
+                                    text="Time: 10:00 PM - 6:00 AM" />
+
+                                <Text id="_IDGenText4"
+                                    text="Department: Logistics" />
+
+                                <ProgressIndicator id="_IDGenProgressIndicator2"
+                                    percentValue="78"
+                                    displayValue="High Fatigue Risk"
+                                    state="Error"
+                                    class="sapUiSmallMarginTop" />
+
+                            </VBox>
+
+                        </f:content>
+
+                    </f:Card>
+
+                </HBox>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

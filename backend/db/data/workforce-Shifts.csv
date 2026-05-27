@@ -1,0 +1,4 @@
+ID,employeeName,shiftType,shiftDate,hours,fatigueRisk,status
+s1000000-0000-0000-0000-000000000001,Rahul Sharma,Morning,2024-01-15,8,2,Completed
+s1000000-0000-0000-0000-000000000002,Priya Mehta,Evening,2024-01-15,10,5,Completed
+s1000000-0000-0000-0000-000000000003,Arjun Patel,Night,2024-01-15,12,8,Active

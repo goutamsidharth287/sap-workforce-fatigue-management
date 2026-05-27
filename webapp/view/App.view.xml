@@ -1,0 +1,89 @@
+<mvc:View
+    controllerName="project2.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:tnt="sap.tnt">
+
+    <tnt:ToolPage id="toolPage">
+
+        <!-- HEADER -->
+
+        <tnt:header>
+
+            <OverflowToolbar id="_IDGenOverflowToolbar">
+
+                <Title id="_IDGenTitle5"
+                    text="Workforce Pulse"
+                    level="H2" />
+
+                <ToolbarSpacer id="_IDGenToolbarSpacer"/>
+
+                <Button id="_IDGenButton"
+                    text="Toggle Theme"
+                    icon="sap-icon://dark-mode"
+                    press=".onToggleTheme" />
+
+            </OverflowToolbar>
+
+        </tnt:header>
+
+        <!-- SIDEBAR -->
+
+        <tnt:sideContent>
+
+            <tnt:SideNavigation id="_IDGenSideNavigation">
+
+                <tnt:NavigationList id="_IDGenNavigationList">
+
+                    <tnt:NavigationListItem id="_IDGenNavigationListItem1"
+                        text="Dashboard"
+                        icon="sap-icon://home"
+                        key="dashboard"
+                        select=".onItemSelect" />
+
+                    <tnt:NavigationListItem id="_IDGenNavigationListItem2"
+                        text="My Shifts"
+                        icon="sap-icon://calendar"
+                        key="myShifts"
+                        select=".onItemSelect" />
+
+                    <tnt:NavigationListItem id="_IDGenNavigationListItem3"
+                        text="Fatigue Alerts"
+                        icon="sap-icon://alert"
+                        key="fatigueAlerts"
+                        select=".onItemSelect" />
+                        <tnt:NavigationListItem id="_IDGenNavigationListItem"
+    text="Manager Center"
+    icon="sap-icon://manager"
+    key="managerDashboard"
+    select=".onItemSelect" />
+
+                    <tnt:NavigationListItem id="_IDGenNavigationListItem4"
+                        text="Analytics"
+                        icon="sap-icon://business-objects-experience"
+                        key="analytics"
+                        select=".onItemSelect" />
+
+                    <tnt:NavigationListItem id="_IDGenNavigationListItem5"
+                        text="AI Analyzer"
+                        icon="sap-icon://activity-items"
+                        key="fatigueAnalyzer"
+                        select=".onItemSelect" />
+
+                </tnt:NavigationList>
+
+            </tnt:SideNavigation>
+
+        </tnt:sideContent>
+
+        <!-- MAIN CONTENT -->
+
+        <tnt:mainContents>
+
+            <App id="app"/>
+
+        </tnt:mainContents>
+
+    </tnt:ToolPage>
+
+</mvc:View>

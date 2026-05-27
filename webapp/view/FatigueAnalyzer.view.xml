@@ -1,0 +1,75 @@
+<mvc:View
+    controllerName="project2.controller.FatigueAnalyzer"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="_IDGenPage4"
+        title="AI Fatigue Analyzer"
+        class="sapUiContentPadding">
+
+        <content>
+
+            <VBox id="_IDGenVBox10" class="sapUiLargeMargin">
+
+                <Title id="_IDGenTitle4"
+                    text="Employee Fatigue Prediction"
+                    level="H2" />
+
+                <Label id="_IDGenLabel" text="Employee Name" />
+
+                <Input
+                    id="employeeInput"
+                    placeholder="Enter employee name" />
+
+                <Label id="_IDGenLabel1"
+                    text="Consecutive Working Days"
+                    class="sapUiSmallMarginTop" />
+
+                <Slider
+                    id="daysSlider"
+                    min="1"
+                    max="14"
+                    value="5"
+                    liveChange=".onAnalyzeFatigue" />
+
+                <Label id="_IDGenLabel2"
+                    text="Overtime Hours"
+                    class="sapUiSmallMarginTop" />
+
+                <Slider
+                    id="hoursSlider"
+                    min="0"
+                    max="20"
+                    value="4"
+                    liveChange=".onAnalyzeFatigue" />
+
+                <Panel id="_IDGenPanel3"
+                    headerText="AI Risk Analysis"
+                    class="sapUiLargeMarginTop aiPanel">
+
+                    <VBox id="_IDGenVBox11" class="sapUiMediumMargin">
+
+                        <ProgressIndicator
+                            id="riskIndicator"
+                            percentValue="35"
+                            displayValue="Moderate Risk"
+                            state="Warning" />
+
+                        <MessageStrip
+                            id="aiRecommendation"
+                            text="AI recommends monitoring workload balance."
+                            type="Information"
+                            showIcon="true"
+                            class="sapUiMediumMarginTop" />
+
+                    </VBox>
+
+                </Panel>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

@@ -1,0 +1,128 @@
+<mvc:View
+    controllerName="project2.controller.ManagerDashboard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:cards="sap.f.cards">
+
+    <Page id="_IDGenPage5"
+        title="Manager Approval Center"
+        class="sapUiContentPadding">
+
+        <content>
+
+            <VBox id="_IDGenVBox12" class="sapUiLargeMargin">
+
+                <Title id="_IDGenTitle6"
+                    text="Pending Workforce Approvals"
+                    level="H2" />
+
+                <!-- APPROVAL CARD 1 -->
+
+                <f:Card id="_IDGenCard2" class="dashboardTile sapUiMediumMarginTop">
+
+                    <f:header >
+
+                        <cards:Header id="_IDGenHeader_RahulSharma" icon="sap-icon://employee" title="Rahul Sharma" subtitle="Night Shift Extension Request" />
+
+                    </f:header>
+
+                    <f:content>
+
+                        <VBox id="_IDGenVBox13" class="sapUiMediumMargin">
+
+                            <ObjectStatus id="_IDGenObjectStatus2"
+                                text="High Fatigue Risk"
+                                state="Error" />
+
+                            <Text id="_IDGenText9"
+                                text="Consecutive shifts: 11 days" />
+
+                            <Text id="_IDGenText10"
+                                text="Overtime hours: 18 hrs" />
+
+                            <MessageStrip id="_IDGenMessageStrip1"
+                                text="AI recommends shift rotation immediately."
+                                type="Warning"
+                                showIcon="true"
+                                class="sapUiSmallMarginTop" />
+
+                            <HBox id="_IDGenHBox4" class="sapUiMediumMarginTop">
+
+                                <Button id="_IDGenButton1"
+                                    text="Approve"
+                                    type="Accept"
+                                    press=".onApprove" />
+
+                                <Button id="_IDGenButton2"
+                                    text="Reject"
+                                    type="Reject"
+                                    class="sapUiSmallMarginBegin"
+                                    press=".onReject" />
+
+                            </HBox>
+
+                        </VBox>
+
+                    </f:content>
+
+                </f:Card>
+
+                <!-- APPROVAL CARD 2 -->
+
+                <f:Card id="_IDGenCard3" class="dashboardTile sapUiMediumMarginTop">
+
+                    <f:header>
+
+                        <cards:Header id="_IDGenHeader3" icon="sap-icon://employee" title="Priya Patel" subtitle="Weekend Overtime Request" />
+
+                    </f:header>
+
+                    <f:content>
+
+                        <VBox id="_IDGenVBox14" class="sapUiMediumMargin">
+
+                            <ObjectStatus id="_IDGenObjectStatus3"
+                                text="Moderate Fatigue Risk"
+                                state="Warning" />
+
+                            <Text id="_IDGenText11"
+                                text="Consecutive shifts: 6 days" />
+
+                            <Text id="_IDGenText12"
+                                text="Overtime hours: 9 hrs" />
+
+                            <MessageStrip id="_IDGenMessageStrip5"
+                                text="AI suggests monitoring overtime closely."
+                                type="Information"
+                                showIcon="true"
+                                class="sapUiSmallMarginTop" />
+
+                            <HBox id="_IDGenHBox5" class="sapUiMediumMarginTop">
+
+                                <Button id="_IDGenButton3"
+                                    text="Approve"
+                                    type="Accept"
+                                    press=".onApprove" />
+
+                                <Button id="_IDGenButton4"
+                                    text="Reject"
+                                    type="Reject"
+                                    class="sapUiSmallMarginBegin"
+                                    press=".onReject" />
+
+                            </HBox>
+
+                        </VBox>
+
+                    </f:content>
+
+                </f:Card>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

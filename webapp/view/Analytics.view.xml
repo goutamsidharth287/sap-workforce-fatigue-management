@@ -1,0 +1,132 @@
+<mvc:View
+    controllerName="project2.controller.Analytics"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:viz="sap.viz.ui5.controls"
+    xmlns:viz.data="sap.viz.ui5.data"
+    xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds">
+
+    <Page id="_IDGenPage3"
+        title="Workforce Analytics"
+        class="sapUiContentPadding">
+
+        <content>
+
+            <VBox id="_IDGenVBox3" class="sapUiMediumMargin">
+
+                <!-- HEADER -->
+
+                <Title id="_IDGenTitle3"
+                    text="Operational Workforce Intelligence"
+                    level="H1" />
+
+                <Text id="_IDGenText5"
+                    text="Real-time workforce analytics and fatigue insights."
+                    class="sapUiSmallMarginBottom" />
+
+                <!-- KPI TILES -->
+
+                <HBox id="_IDGenHBox1"
+                    wrap="Wrap"
+                    justifyContent="SpaceAround">
+
+                    <GenericTile id="_IDGenGenericTile3" class="tileLayout" header="Attendance Rate">
+
+                        <TileContent id="_IDGenTileContent3">
+
+                            <NumericContent id="_IDGenNumericContent"
+                                value="91%"
+                                valueColor="Good" />
+
+                        </TileContent>
+
+                    </GenericTile>
+
+                    <GenericTile id="_IDGenGenericTile4" class="tileLayout" header="Overtime Cases">
+
+                        <TileContent id="_IDGenTileContent4">
+
+                            <NumericContent id="_IDGenNumericContent3"
+                                value="24"
+                                valueColor="Critical" />
+
+                        </TileContent>
+
+                    </GenericTile>
+
+                    <GenericTile id="_IDGenGenericTile5" class="tileLayout" header="Critical Fatigue Risks">
+
+                        <TileContent id="_IDGenTileContent5">
+
+                            <NumericContent id="_IDGenNumericContent4"
+                                value="6"
+                                valueColor="Error" />
+
+                        </TileContent>
+
+                    </GenericTile>
+
+                </HBox>
+
+                <!-- CHART -->
+
+                <Panel id="_IDGenPanel"
+                    headerText="Department Workload Distribution"
+                    class="sapUiMediumMarginTop">
+
+                    <viz:VizFrame
+                        id="idVizFrame"
+                        vizType="column"
+                        width="100%"
+                        height="400px">
+
+                        <viz:dataset>
+
+                            <viz.data:FlattenedDataset id="_IDGenFlattenedDataset"
+                                data="{/workloadData}">
+
+                                <viz.data:dimensions>
+
+                                    <viz.data:DimensionDefinition id="_IDGenDimensionDefinition"
+                                        name="Department"
+                                        value="{department}" />
+
+                                </viz.data:dimensions>
+
+                                <viz.data:measures>
+
+                                    <viz.data:MeasureDefinition id="_IDGenMeasureDefinition"
+                                        name="Workload"
+                                        value="{workload}" />
+
+                                </viz.data:measures>
+
+                            </viz.data:FlattenedDataset>
+
+                        </viz:dataset>
+
+                        <viz:feeds>
+
+                            <viz.feeds:FeedItem id="_IDGenFeedItem1"
+                                uid="valueAxis"
+                                type="Measure"
+                                values="Workload" />
+
+                            <viz.feeds:FeedItem id="_IDGenFeedItem2"
+                                uid="categoryAxis"
+                                type="Dimension"
+                                values="Department" />
+
+                        </viz:feeds>
+
+                    </viz:VizFrame>
+
+                </Panel>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

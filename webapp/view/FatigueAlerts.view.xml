@@ -1,0 +1,47 @@
+<mvc:View
+    controllerName="project2.controller.FatigueAlerts"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="_IDGenPage2"
+        title="Fatigue Alerts"
+        class="sapUiContentPadding">
+
+        <content>
+
+            <VBox id="_IDGenVBox2" class="sapUiMediumMargin">
+
+                <Title id="_IDGenTitle2"
+                    text="Employee Fatigue Monitoring"
+                    level="H2" />
+
+                <MessageStrip id="_IDGenMessageStrip"
+                    text="12 employees are approaching fatigue risk thresholds."
+                    type="Warning"
+                    showIcon="true" />
+
+                <List id="_IDGenList">
+
+                    <StandardListItem id="_IDGenStandardListItem1"
+                        title="Rahul Sharma"
+                        description="Worked 11 consecutive days"
+                        icon="sap-icon://alert"
+                        info="High Risk"
+                        infoState="Error" />
+
+                    <StandardListItem id="_IDGenStandardListItem2"
+                        title="Priya Patel"
+                        description="Exceeded overtime limit"
+                        icon="sap-icon://warning"
+                        info="Moderate Risk"
+                        infoState="Warning" />
+
+                </List>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>
